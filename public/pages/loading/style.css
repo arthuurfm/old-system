@@ -1,0 +1,52 @@
+@import url('../../styles/reset.css');
+@import url('../../styles/root.css');
+
+body {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: var(--font-style);
+}
+
+.box {
+  width: 500px;
+  height: 500px;
+  
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.logo {
+  width: 150px;
+  height: 150px;
+}
+
+h1 {
+  font-size: 48px;
+  margin: 12px 0 24px 0;
+}
+
+.progress-bar {
+  width: 100%;
+  height: 28px;
+  border: 2px solid var(--text-color);
+  padding: 4px;
+
+  display: flex;
+  gap: 4px;
+}
+
+.bar {
+  flex: 1;
+  height: 100%;
+  background: transparent;
+}
+
+.bar.active {
+  background-color: var(--text-color);
+}
