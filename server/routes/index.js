@@ -13,6 +13,17 @@ function routes(app) {
   // entra no diretório pages.
   const pagesDirectory = path.join(publicDirectory, 'pages');
 
+  // Rota inicial
+  const loadingPage = path.join(
+    pagesDirectory,
+    "loading",
+    "index.html"
+  );
+
+  app.get("/", (req, res) => {
+    res.sendFile(loadingPage);
+  });
+
   // lê todas as pastas dentro de public/pages.
   const folders = fs.readdirSync(pagesDirectory);
 

@@ -2,8 +2,6 @@
 @import url('../../styles/root.css');
 
 body {
-  background-color: var(--bg-color);
-  color: var(--text-color);
   height: 100vh;
   display: flex;
   justify-content: center;
@@ -22,13 +20,9 @@ body {
 }
 
 .logo {
-  width: 150px;
-  height: 150px;
-}
-
-h1 {
-  font-size: 48px;
-  margin: 12px 0 24px 0;
+  width: 270px;
+  height: 250px;
+  margin-bottom: 12px;
 }
 
 .progress-bar {
@@ -49,4 +43,9 @@ h1 {
 
 .bar.active {
   background-color: var(--text-color);
+}
+
+span {
+  margin-top: 12px;
+  font-size: 20px;
 }

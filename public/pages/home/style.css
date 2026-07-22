@@ -1,0 +1,9 @@
+@import url("../../styles/reset.css");
+@import url("../../styles/root.css");
+
+body {
+  display: flex;
+  flex-direction: column-reverse;
+  height: 100vh;
+  padding: 32px 0;
+}

@@ -14,6 +14,7 @@ let current = 0;
 
 const interval = setInterval(() => {
   if (current >= progress.length) {
+    window.location.href = "/home";
     clearInterval(interval);
     return;
   }
@@ -22,4 +23,4 @@ const interval = setInterval(() => {
   progress[current].classList.add("active");
   current++;
  
-}, 200);
+}, 100);
